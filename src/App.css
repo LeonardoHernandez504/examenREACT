@@ -1,0 +1,191 @@
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-shell__main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.app-shell__content {
+  padding: 32px 40px;
+  flex: 1;
+}
+
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  background: var(--color-panel-alt);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.sidebar__user {
+  background: var(--color-accent);
+  padding: 24px 20px;
+}
+
+.sidebar__user p {
+  color: #fff;
+  font-weight: 700;
+  font-size: 14.5px;
+}
+
+.sidebar__nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.sidebar__link {
+  display: block;
+  padding: 13px 20px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.sidebar__link:hover {
+  color: var(--color-text);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.sidebar__link--active {
+  color: #fff;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.06);
+  border-left: 3px solid var(--color-accent);
+}
+
+.sidebar__team {
+  margin-top: auto;
+  padding: 16px 20px 22px;
+  border-top: 1px solid var(--color-border);
+}
+
+.sidebar__team-label {
+  display: block;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #5C6787;
+  margin-bottom: 8px;
+}
+
+.sidebar__team li {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  padding: 2px 0;
+  line-height: 1.4;
+}
+
+
+.topbar {
+  background: var(--color-panel);
+  padding: 24px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.topbar__title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: right;
+}
+
+.inicio h2,
+.docentes h2 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.inicio p,
+.docentes p {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.clases h2 {
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.clase-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.clase-card__imagen {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  display: block;
+}
+
+.clase-card__body {
+  padding: 16px;
+}
+
+.clase-card__body h3 {
+  font-size: 14.5px;
+  margin-bottom: 6px;
+}
+
+.clase-card__body p {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.clase-card__boton {
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  transition: background 0.15s ease;
+}
+
+.clase-card__boton:hover {
+  background: var(--color-accent-hover);
+}
+
+
+@media (max-width: 720px) {
+  .sidebar {
+    width: 180px;
+  }
+  .app-shell__content {
+    padding: 20px;
+  }
+  .topbar {
+    padding: 18px 24px;
+  }
+  .topbar__title {
+    font-size: 20px;
+  }
+}
